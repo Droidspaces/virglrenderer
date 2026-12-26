@@ -1234,7 +1234,7 @@ void virgl_renderer_reset(void)
       vrend_renderer_reset();
 #endif
 
-   if (state.vrend_initialized)
+   if (state.vhsakmt_initialized)
       vhsakmt_device_reset();
 
    if (state.drm_initialized)
